@@ -1,0 +1,8 @@
+.DS_Store
+.ipynb_checkpoints/
+.ipynb_checkpoints/*
+venv
+./venv/* 
+./data/.ipynb_checkpoints/*
+./data/.ipynb_checkpoints
+./data/.DS_Store
